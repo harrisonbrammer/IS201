@@ -1,0 +1,45 @@
+body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+
+    background-color: #2f2419;
+    color: #fff8ef;
+}
+.feature-image {
+    width: 300px;
+    height: auto;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+.image-section {
+    text-align: center;
+}
+.emphasizeText1 {
+    font-weight: bold;
+    color: orange
+}
+.emphasizeText2 {
+    font-weight: bold;
+    color: white
+}
+.emphasizeText3 {
+    font-weight: bold;
+    color: green;
+}
+div.content-card {
+    background-color: #3e2c1c;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 8px;
+    max-width: 800px;
+}
+.tableauPlaceholder {
+    width: 100%;
+    height: 500px;
+    background-color: #555;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff8ef;
+    font-size: 18px;
+}
